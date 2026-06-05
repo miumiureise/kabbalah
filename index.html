@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>カバラ数秘術計算ツール</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="calculator" aria-labelledby="page-title">
+      <p class="eyebrow">Numerology Guide</p>
+      <h1 id="page-title">カバラ数秘術計算ツール</h1>
+      <p class="lead">
+        生年月日の数字から、自己理解の小さなヒントを見つけます。
+      </p>
+
+      <form id="birthday-form" class="form">
+        <label for="birthday">生年月日</label>
+        <div class="input-row">
+          <input id="birthday" name="birthday" type="date" required>
+          <button type="submit">計算する</button>
+        </div>
+      </form>
+
+      <section id="result" class="result hidden" aria-live="polite">
+        <p class="result-label">あなたの数秘ナンバー</p>
+        <p id="number" class="number"></p>
+        <p id="keywords" class="keywords"></p>
+        <p id="message" class="message"></p>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
